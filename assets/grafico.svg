@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="880" height="420" fill="#12102e"/>
+<text x="40" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#eef2ff">ARA 217 — minutos estudados × meta</text>
+<text x="40" y="76" font-family="sans-serif" font-size="15" fill="#a5b4fc">Turma da Madrugada · 900 de 1200 min (75%)</text>
+<text x="40" y="140" font-family="sans-serif" font-size="16" fill="#eef2ff">Clara</text>
+<rect x="160" y="120" width="560" height="26" rx="13" fill="#26225c"/>
+<rect x="160" y="120" width="560" height="26" rx="13" fill="#818cf8"/>
+<text x="736" y="140" font-family="sans-serif" font-size="16" fill="#eef2ff">100%</text>
+<text x="40" y="208" font-family="sans-serif" font-size="16" fill="#eef2ff">Ana</text>
+<rect x="160" y="188" width="560" height="26" rx="13" fill="#26225c"/>
+<rect x="160" y="188" width="504" height="26" rx="13" fill="#a3e635"/>
+<text x="736" y="208" font-family="sans-serif" font-size="16" fill="#eef2ff">90%</text>
+<text x="40" y="276" font-family="sans-serif" font-size="16" fill="#eef2ff">Bruno</text>
+<rect x="160" y="256" width="560" height="26" rx="13" fill="#26225c"/>
+<rect x="160" y="256" width="392" height="26" rx="13" fill="#38bdf8"/>
+<text x="736" y="276" font-family="sans-serif" font-size="16" fill="#eef2ff">70%</text>
+<text x="40" y="344" font-family="sans-serif" font-size="16" fill="#eef2ff">Diego</text>
+<rect x="160" y="324" width="560" height="26" rx="13" fill="#26225c"/>
+<rect x="160" y="324" width="224" height="26" rx="13" fill="#f472b6"/>
+<text x="736" y="344" font-family="sans-serif" font-size="16" fill="#eef2ff">40%</text>
+</svg>
