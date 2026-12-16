@@ -1,0 +1,10 @@
+{
+  "grupo": "Clube de Cálculo",
+  "meta_minutos": 900,
+  "pomodoro": { "foco": 25, "pausa": 5, "ciclos": 4 },
+  "membros": [
+    { "nome": "Ana", "minutos": 270, "meta": 300, "sessoes": 9, "apoios": 5, "nota": "revisou o resumo" },
+    { "nome": "Bruno", "minutos": 210, "meta": 300, "sessoes": 7, "apoios": 3, "nota": "pediu ajuda em integrais" },
+    { "nome": "Diego", "minutos": 120, "meta": 300, "sessoes": 4, "apoios": 1, "nota": "semana corrida" }
+  ]
+}
